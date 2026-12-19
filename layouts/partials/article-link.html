@@ -1,0 +1,16 @@
+    <a class="external-post" href="{{ .url }}" target="_blank" rel="noopener"
+       {{ if .search }}data-search="{{ .title }} {{ .publisher }} {{ .date.Format "January 2006" }}"{{ end }}>
+      <div class="post-cover" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M5 3h10l4 4v14H5zM8 10h8M8 14h8M8 18h5"/>
+        </svg>
+        {{ with .image }}
+          {{ if fileExists (printf "static/portfolio/writing/%s" .) }}
+            <img src="/portfolio/writing/{{ . }}" alt="" loading="lazy" decoding="async">
+          {{ end }}
+        {{ end }}
+      </div>
+      <time datetime="{{ .month }}">{{ .date.Format "Jan 2006" }}</time>
+      <span>{{ .title }}</span>
+      <small>{{ .publisher }}{{ if .featured }} · {{ .citations }} citations{{ end }} ↗</small>
+    </a>

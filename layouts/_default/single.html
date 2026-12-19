@@ -1,0 +1,46 @@
+{{ define "main" }}
+<article class="page">
+{{ if eq .Section "post" }}<small>{{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} min read</small>{{ end }}
+<h1>{{ .Title }}</h1>
+{{ if eq .Slug "sourab-mangrulkar" }}
+<p class="invocation" lang="hi">॥ जय श्री राम ॥</p>
+{{ end }}
+{{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+{{ if eq .Slug "sourab-mangrulkar" }}
+<p>I'm an Applied Scientist III at Eternal in Bengaluru. I curate training data, run supervised fine-tuning and design evaluation benchmarks using frontier open-weight models ranging from hundreds of billions to trillions of parameters. I lead a team of three. Recently, I’ve focused on agentic AI, particularly multi-agent systems and recursive self-improvement (RSI) of agent harnesses. Separately, I work on decision models. Before that I worked on search at Amazon, created PEFT at Hugging Face and built click prediction models at Microsoft.</p>
+<a class="ask" href="/AI-Avatar/?topic=art" data-chat>Ask about my artwork ↗</a>
+{{ end }}
+{{ if .Params.links }}
+<div class="prose">{{ .Content }}</div>
+{{ range .Params.links }}<a class="row" href="{{ .website }}">{{ .title }}<span>↗</span></a>{{ end }}
+{{ range site.Menus.social }}<a class="row" href="{{ if eq .Identifier "chatbot" }}/AI-Avatar/{{ else }}{{ .URL }}{{ end }}">{{ if eq .Identifier "chatbot" }}Ask my AI avatar{{ else }}{{ .Name }}{{ end }}<span>↗</span></a>{{ end }}
+{{ else }}
+{{ if gt .ReadingTime 3 }}<details><summary>On this page</summary>{{ .TableOfContents }}</details>{{ end }}
+<div class="prose {{ if eq .Slug "sourab-mangrulkar" }}art{{ end }}">{{ .Content }}</div>
+{{ if eq .Slug "sourab-mangrulkar" }}
+<h2>Moments from work</h2>
+<div class="prose art-grid career-grid">
+  {{ range slice
+    (slice "area83.jpeg" "Amazon Search team outing at Area 83")
+    (slice "skills.png" "NIT Goa Alumni Meet Presentation · Apr 25, 2025")
+    (slice "peftTalk.png" "Mark Saroufim’s post about my PEFT talk @ NeurIPS workshop · Dec 16, 2023")
+    (slice "offsite.jpeg" "Accelerate team at the Hugging Face offsite, 2023")
+    (slice "kdd.webp" "KDD 22 @ Amazon IML")
+    (slice "microsoft.jpeg" "Microsoft team photo on a decorated cake") }}
+    <figure>
+      <img loading="lazy" src="/portfolio/career/{{ index . 0 }}" alt="{{ index . 1 }}">
+      <figcaption>{{ index . 1 }}</figcaption>
+    </figure>
+  {{ end }}
+</div>
+{{ end }}
+{{ partial "chips.html" . }}
+<p>{{ site.Params.article.license.default }}</p>
+{{ end }}
+{{ if .Params.links }}
+<a class="ask" href="/AI-Avatar/?topic=research" data-chat>Ask about my research ↗</a>
+{{ else }}
+<a class="ask" href="/AI-Avatar/?topic=career" data-chat>Ask about my career ↗</a>
+{{ end }}
+</article>
+{{ end }}

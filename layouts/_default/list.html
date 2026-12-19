@@ -1,0 +1,5 @@
+{{ define "main" }}
+<section class="page"><h1>{{ .Title }}</h1>{{ .Content }}
+{{ range .Pages.ByDate.Reverse }}{{ partial "row.html" (dict "page" . "search" false) }}{{ end }}
+</section>
+{{ end }}

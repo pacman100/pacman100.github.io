@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section class="page">
+  <h1>Writing</h1>
+  <p class="lead">My posts here and articles I’ve written with others. Links marked ↗ open on the original publisher’s site.</p>
+  <details><summary>Browse local archives by category or tag</summary>
+    {{ partial "chips.html" . }}
+  </details>
+  {{ partial "writing.html" (dict "search" false) }}
+</section>
+{{ end }}

@@ -1,0 +1,7 @@
+<div class="chips">
+{{ range slice "categories" "tags" }}
+  {{ $items := $.GetTerms . }}
+  {{ if eq $.Layout "archives" }}{{ $items = (site.GetPage .).Pages }}{{ end }}
+  {{ range $items }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+{{ end }}
+</div>

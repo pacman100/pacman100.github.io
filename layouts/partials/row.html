@@ -1,0 +1,11 @@
+{{ $search := .search }}{{ with .page }}
+<a class="row" href="{{ .RelPermalink }}" {{ if eq .Section "post" }}data-search="{{ .Title }} {{ .Description }} {{ with .Params.categories }}{{ delimit . " " }}{{ end }} {{ with .Params.tags }}{{ delimit . " " }}{{ end }} {{ if $search }}{{ .Plain }}{{ end }}"{{ end }}>
+  {{ with .Params.image }}{{ with $.page.Resources.GetMatch . }}
+    <img loading="lazy" alt="" src="{{ (.Fit "360x260").RelPermalink }}">
+  {{ end }}{{ end }}
+  <div>{{ if not .Date.IsZero }}<small>{{ .Date.Format "Jan 2, 2006" }} · {{ .ReadingTime }} min read</small>{{ end }}
+    <h3>{{ .Title }}</h3>
+    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+  </div><span aria-hidden="true">→</span>
+</a>
+{{ end }}

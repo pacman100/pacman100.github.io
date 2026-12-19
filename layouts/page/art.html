@@ -1,0 +1,24 @@
+{{ define "main" }}
+<section class="page">
+  <h1>Art</h1>
+  <p class="lead">A few of my paintings, sketches and photographs. Select an image to see it in full.</p>
+  {{ $about := site.GetPage "/post/hello-world" }}
+    <div class="prose art-grid">
+      {{ range $work := slice
+        (slice "cover.jpeg" "Colours of Nature" "Painting")
+        (slice "waves.jpeg" "Joy of Painting" "Painting")
+        (slice "forever.jpeg" "Then, Now and Forever" "Painting")
+        (slice "wolf.jpeg" "A lone wolf" "Sketch")
+        (slice "parrots.jpeg" "Parrots on a tree" "Sketch")
+        (slice "infinity.jpeg" "Adding infinite sparkles to your life" "Photography") }}
+        {{ with $about.Resources.GetMatch (index $work 0) }}
+            <figure>
+              <img src="{{ .RelPermalink }}" alt="{{ index $work 1 }}" loading="lazy">
+              <figcaption><small>{{ index $work 2 }}</small>{{ index $work 1 }}</figcaption>
+            </figure>
+        {{ end }}
+      {{ end }}
+    </div>
+  <a class="more" href="https://in.pinterest.com/sourab_m/">More on Pinterest ↗</a>
+</section>
+{{ end }}

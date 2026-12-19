@@ -1,0 +1,108 @@
+[
+  {
+    "month": "2024-03",
+    "title": "You can now train a 70b language model at home",
+    "url": "https://www.answer.ai/posts/2024-03-06-fsdp-qlora.html",
+    "publisher": "Answer.AI",
+    "image": "fsdp-qlora.webp",
+    "source": "https://www.answer.ai/posts/fsdp-qlora.png"
+  },
+  {
+    "month": "2024-02",
+    "title": "🤗 PEFT welcomes new merging methods",
+    "url": "https://huggingface.co/blog/peft_merging",
+    "publisher": "Hugging Face",
+    "image": "peft-merging.webp",
+    "source": "https://huggingface.co/blog/assets/peft_merging/thumbnail.png"
+  },
+  {
+    "month": "2024-01",
+    "title": "Finetune LLMs on your own consumer hardware using tools from PyTorch and Hugging Face ecosystem",
+    "url": "https://pytorch.org/blog/finetune-llms/",
+    "publisher": "PyTorch",
+    "image": "consumer-hardware.webp",
+    "source": "https://pytorch.org/wp-content/uploads/2024/11/fg1-10.png"
+  },
+  {
+    "month": "2023-12",
+    "title": "Mixture of Experts Explained",
+    "url": "https://huggingface.co/blog/moe",
+    "publisher": "Hugging Face",
+    "image": "moe.webp",
+    "source": "https://huggingface.co/blog/assets/moe/thumbnail.png",
+    "citations": 29
+  },
+  {
+    "month": "2023-10",
+    "title": "Personal Copilot: Train Your Own Coding Assistant",
+    "url": "https://huggingface.co/blog/personal-copilot",
+    "publisher": "Hugging Face",
+    "image": "personal-copilot.webp",
+    "source": "https://huggingface.co/blog/assets/170_personal_copilot/thumbnail.png"
+  },
+  {
+    "month": "2023-10",
+    "title": "Falcon 180B Finetuning using 🤗 PEFT and DeepSpeed",
+    "url": "https://medium.com/@sourabmangrulkar/falcon-180b-finetuning-using-peft-and-deepspeed-b92643091d99",
+    "publisher": "Medium",
+    "image": "falcon-180b.webp",
+    "source": "https://miro.medium.com/v2/resize:fit:4800/format:webp/1*IbeH2W4UfU1cxOccXFMqtw.png"
+  },
+  {
+    "month": "2023-09",
+    "title": "Fine-tuning Llama 2 70B using PyTorch FSDP",
+    "url": "https://huggingface.co/blog/ram-efficient-pytorch-fsdp",
+    "publisher": "Hugging Face",
+    "image": "llama-fsdp.webp",
+    "source": "https://huggingface.co/blog/assets/160_fsdp_llama/thumbnail.jpg"
+  },
+  {
+    "month": "2023-08",
+    "title": "Large Scale Training of Hugging Face Transformers on TPUs With PyTorch/XLA FSDP",
+    "url": "https://pytorch.org/blog/large-scale-training-hugging-face/",
+    "publisher": "PyTorch",
+    "image": "tpu-fsdp.svg",
+    "source": "https://pytorch.org/wp-content/uploads/2023/08/hugging_face_transformers.svg"
+  },
+  {
+    "month": "2023-06",
+    "title": "The Falcon has landed in the Hugging Face ecosystem",
+    "url": "https://huggingface.co/blog/falcon",
+    "publisher": "Hugging Face",
+    "image": "falcon.webp",
+    "source": "https://huggingface.co/blog/assets/147_falcon/falcon_thumbnail.jpg"
+  },
+  {
+    "month": "2023-05",
+    "title": "Making LLMs even more accessible with bitsandbytes, 4-bit quantization and QLoRA",
+    "url": "https://huggingface.co/blog/4bit-transformers-bitsandbytes",
+    "publisher": "Hugging Face",
+    "image": "qlora.webp",
+    "source": "https://huggingface.co/blog/assets/96_hf_bitsandbytes_integration/Thumbnail_blue.png",
+    "citations": 11
+  },
+  {
+    "month": "2023-02",
+    "title": "🤗 PEFT: Parameter-Efficient Fine-Tuning of Billion-Scale Models on Low-Resource Hardware",
+    "url": "https://huggingface.co/blog/peft",
+    "publisher": "Hugging Face",
+    "image": "peft.webp",
+    "source": "https://huggingface.co/blog/assets/130_peft/thumbnail.png"
+  },
+  {
+    "month": "2022-06",
+    "title": "Accelerate Large Model Training using DeepSpeed",
+    "url": "https://huggingface.co/blog/accelerate-deepspeed",
+    "publisher": "Hugging Face",
+    "image": "deepspeed.webp",
+    "source": "https://huggingface.co/blog/assets/83_accelerate_deepspeed/deepspeed-thumbnail.png"
+  },
+  {
+    "month": "2022-05",
+    "title": "Accelerate Large Model Training using PyTorch Fully Sharded Data Parallel",
+    "url": "https://huggingface.co/blog/pytorch-fsdp",
+    "publisher": "Hugging Face",
+    "image": "fsdp.webp",
+    "source": "https://huggingface.co/blog/assets/62_pytorch_fsdp/fsdp-thumbnail.png"
+  }
+]

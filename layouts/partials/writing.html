@@ -1,0 +1,21 @@
+{{/* Keep month-only dates for external articles and the profile's order within a month. */}}
+{{ $entries := slice }}
+{{ range (where site.RegularPages "Section" "post").ByDate.Reverse }}
+  {{ $entries = $entries | append (dict "month" (.Date.Format "2006-01") "local" .) }}
+{{ end }}
+{{ range site.Data.writing }}
+  {{ $entries = $entries | append . }}
+{{ end }}
+{{ $year := "" }}
+{{ range sort $entries "month" "desc" }}
+  {{ $date := time.AsTime (printf "%s-01" .month) }}
+  {{ if and (not $.search) (ne $year ($date.Format "2006")) }}
+    {{ $year = $date.Format "2006" }}
+    <h2 id="{{ $year }}">{{ $year }}</h2>
+  {{ end }}
+  {{ if .local }}
+    {{ partial "row.html" (dict "page" .local "search" $.search) }}
+  {{ else }}
+    {{ partial "article-link.html" (merge . (dict "date" $date "search" $.search)) }}
+  {{ end }}
+{{ end }}

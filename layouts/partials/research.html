@@ -1,0 +1,30 @@
+{{ range $group := slice "papers" "software" }}
+  {{ $heading := "" }}
+  {{ range index site.Data.research $group }}
+    {{ $year := substr .date 0 4 }}
+    {{ $date := .date }}
+    {{ if eq $group "papers" }}
+      {{ $date = (time.AsTime (printf "%s-01" .date)).Format "Jan 2006" }}
+    {{ else }}
+      {{ $year = "Research software" }}
+    {{ end }}
+    {{ if and (not $.search) (ne $year $heading) }}
+      <h2 {{ if eq $group "software" }}id="software"{{ end }}>{{ $year }}</h2>
+      {{ $heading = $year }}
+    {{ end }}
+    <article class="publication" {{ if $.search }}data-search="research {{ .title }} {{ .venue }} {{ $date }} {{ with .authors }}{{ delimit . " " }}{{ end }}{{ range .contributions }} {{ .title }}{{ end }}"{{ end }}>
+      <a class="paper-link" href="{{ .url }}" target="_blank" rel="noopener">
+        <span class="paper-mark" aria-hidden="true">{{ .label }}</span>
+        <span class="paper-meta">{{ if .contributions }}{{ $date }}{{ else }}<time datetime="{{ .date }}">{{ $date }}</time>{{ end }} · {{ .venue }} ↗</span>
+        <strong>{{ .title }}</strong>
+      </a>
+      {{ if .contributions }}
+        <p>My contributions include {{ range $i, $change := .contributions }}{{ if $i }} and {{ end }}<a class="contribution" href="https://github.com/huggingface/transformers/pull/{{ $change.pr }}">{{ $change.title }} ↗</a>{{ end }}.</p>
+      {{ else if gt (len .authors) 8 }}
+        <details><summary>{{ index .authors 0 }} et al. · All {{ len .authors }} authors</summary>{{ delimit .authors ", " }}</details>
+      {{ else }}
+        <p>{{ delimit .authors ", " }}</p>
+      {{ end }}
+    </article>
+  {{ end }}
+{{ end }}

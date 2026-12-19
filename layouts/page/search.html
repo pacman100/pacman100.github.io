@@ -1,0 +1,8 @@
+{{ define "main" }}
+<section class="page"><h1>Search</h1>
+<input id="query" type="search" autofocus placeholder="Search writing, papers and authors" aria-label="Search writing and research">
+<p id="empty" hidden>No matching results. Try another search.</p>
+{{ partial "writing.html" (dict "search" true) }}
+{{ partial "research.html" (dict "search" true) }}
+</section>
+{{ end }}

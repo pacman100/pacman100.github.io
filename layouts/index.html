@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ partial "hero.html" . }}
+<section>
+  <div class="section-head"><h2>Writing</h2><a class="more" href="/archives/">All writing →</a></div>
+  <p class="citation-note">My two most cited blog posts on <a href="https://scholar.google.com/citations?user=KIIOeqEAAAAJ&amp;hl=en">Google Scholar ↗</a> · December 2026</p>
+  {{ range first 2 (sort (where site.Data.writing "citations" "gt" 0) "citations" "desc") }}
+    {{ partial "article-link.html" (merge . (dict "date" (time.AsTime (printf "%s-01" .month)) "featured" true)) }}
+  {{ end }}
+  {{ range (where site.RegularPages "Section" "post").ByDate.Reverse }}{{ if ne .Slug "sourab-mangrulkar" }}{{ partial "row.html" (dict "page" . "search" false) }}{{ end }}{{ end }}
+</section>
+{{ end }}

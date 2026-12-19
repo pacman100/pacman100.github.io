@@ -1,0 +1,155 @@
+{
+  "papers": [
+    {
+      "date": "2023-01",
+      "venue": "arXiv · DL4C at ICLR 2023",
+      "label": "SantaCoder",
+      "title": "SantaCoder: don't reach for the stars!",
+      "authors": [
+        "Loubna Ben Allal",
+        "Raymond Li",
+        "Denis Kocetkov",
+        "Chenghao Mou",
+        "Christopher Akiki",
+        "Carlos Munoz Ferrandis",
+        "Niklas Muennighoff",
+        "Mayank Mishra",
+        "Alex Gu",
+        "Manan Dey",
+        "Logesh Kumar Umapathi",
+        "Carolyn Jane Anderson",
+        "Yangtian Zi",
+        "Joel Lamy Poirier",
+        "Hailey Schoelkopf",
+        "Sergey Troshin",
+        "Dmitry Abulkhanov",
+        "Manuel Romero",
+        "Michael Lappert",
+        "Francesco De Toni",
+        "Bernardo García del Río",
+        "Qian Liu",
+        "Shamik Bose",
+        "Urvashi Bhattacharyya",
+        "Terry Yue Zhuo",
+        "Ian Yu",
+        "Paulo Villegas",
+        "Marco Zocca",
+        "Sourab Mangrulkar",
+        "David Lansky",
+        "Huu Nguyen",
+        "Danish Contractor",
+        "Luis Villa",
+        "Jia Li",
+        "Dzmitry Bahdanau",
+        "Yacine Jernite",
+        "Sean Hughes",
+        "Daniel Fried",
+        "Arjun Guha",
+        "Harm de Vries",
+        "Leandro von Werra"
+      ],
+      "url": "https://arxiv.org/abs/2301.03988"
+    },
+    {
+      "date": "2022-08",
+      "venue": "KDD · Applied Data Science",
+      "label": "BE3R",
+      "title": "BE3R: BERT based Early-Exit Using Expert Routing",
+      "authors": [
+        "Sourab Mangrulkar",
+        "Ankith M S",
+        "Vivek Sembium"
+      ],
+      "url": "https://www.amazon.science/publications/be3r-bert-based-early-exit-using-expert-routing"
+    },
+    {
+      "date": "2022-07",
+      "venue": "SIGIR Workshop on eCommerce",
+      "label": "HISS",
+      "title": "HISS: A Novel Hybrid Inference Architecture in Embedding Based Product Sourcing using Knowledge Distillation",
+      "authors": [
+        "Ankith M S",
+        "Sourab Mangrulkar",
+        "Vivek Sembium"
+      ],
+      "url": "https://www.amazon.science/publications/hiss-a-novel-hybrid-inference-architecture-in-embedding-based-product-sourcing-using-knowledge-distillation"
+    },
+    {
+      "date": "2022-04",
+      "venue": "The Web Conference · Companion Proceedings",
+      "label": "WWW",
+      "title": "Multilingual Semantic Sourcing using Product Images for Cross-lingual Alignment",
+      "authors": [
+        "Sourab Mangrulkar",
+        "Ankith M S",
+        "Vivek Sembium"
+      ],
+      "url": "https://www.amazon.science/publications/multilingual-semantic-sourcing-using-product-images-for-cross-lingual-alignment"
+    },
+    {
+      "date": "2018-07",
+      "venue": "SIGDIAL",
+      "label": "NLG",
+      "title": "A Context-aware Convolutional Natural Language Generation model for Dialogue Systems",
+      "authors": [
+        "Sourab Mangrulkar",
+        "Suhani Shrivastava",
+        "Veena Thenkanidiyoor",
+        "Dileep Aroor Dinesh"
+      ],
+      "url": "https://aclanthology.org/W18-5020/"
+    }
+  ],
+  "software": [
+    {
+      "date": "2022–2024",
+      "venue": "Hugging Face · Core contributor",
+      "label": "Trainer",
+      "title": "Transformers Trainer API",
+      "url": "https://huggingface.co/docs/transformers/en/main_classes/trainer",
+      "contributions": [
+        {
+          "title": "PyTorch FSDP integration",
+          "pr": 17136
+        },
+        {
+          "title": "QLoRA with FSDP and DeepSpeed ZeRO-3",
+          "pr": 29587
+        }
+      ]
+    },
+    {
+      "date": "2022",
+      "venue": "Hugging Face · Software",
+      "label": "PEFT",
+      "title": "PEFT: State-of-the-art Parameter-Efficient Fine-Tuning methods",
+      "authors": [
+        "Sourab Mangrulkar",
+        "Sylvain Gugger",
+        "Lysandre Debut",
+        "Younes Belkada",
+        "Sayak Paul",
+        "Benjamin Bossan",
+        "Marian Tietz"
+      ],
+      "url": "https://github.com/huggingface/peft"
+    },
+    {
+      "date": "2022",
+      "venue": "Hugging Face · Software",
+      "label": "Accelerate",
+      "title": "Accelerate: Training and inference at scale made simple, efficient and adaptable.",
+      "authors": [
+        "Sylvain Gugger",
+        "Lysandre Debut",
+        "Thomas Wolf",
+        "Philipp Schmid",
+        "Zachary Mueller",
+        "Sourab Mangrulkar",
+        "Marc Sun",
+        "Benjamin Bossan"
+      ],
+      "url": "https://github.com/huggingface/accelerate"
+    }
+  ]
+}

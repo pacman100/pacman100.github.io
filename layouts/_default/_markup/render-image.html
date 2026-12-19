@@ -1,0 +1,3 @@
+{{- $url := .Destination -}}
+{{- with .Page.Resources.GetMatch .Destination }}{{ $url = .RelPermalink }}{{ end -}}
+<img loading="lazy" src="{{ $url }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }}>
